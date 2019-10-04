@@ -1,0 +1,1 @@
+[[/images/manual_191004_footer.png]]
