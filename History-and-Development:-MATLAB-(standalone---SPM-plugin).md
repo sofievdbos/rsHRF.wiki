@@ -1,10 +1,11 @@
-**GitHub Commit History: MATLAB (standalone + SPM plugin)** 💯 
+📅 **GitHub Commit History: MATLAB (standalone + SPM plugin)**   
 
 ***
 
-Files with: 
+Files with:
+
 ```diff
-+  Additions
++  Additions 
 ``` 
 ```diff
 !  Modifications
@@ -22,9 +23,11 @@ Files with:
 <details><summary> <i>Jul 20, 2016</i> </summary>
 
 <details><summary>
+
 ```diff
 +  CODE: canon2dd
 ``` 
+ 
 </summary>
 
 MATLAB code for voxel-wise resting-state HRF estimation and deconvolution<sup>[1](#1)</sup> as well as parameter retrieval<sup>[2](#2)</sup> (RH, TTP, and FWHM) using a canonical HRF with its delay and dispersion derivatives (denoted as __*canon2dd*__); also including an option to upsample the time resolution and the temporal mask used to exclude pseudo point process events induced by motion artifacts. Some subfunctions of the MATLAB code are modified from the HRF Estimation Toolbox<sup>[3](#3)</sup> ([Lindquist, Waugh, & Wager, 2007](#ref1)). 	
@@ -34,15 +37,21 @@ MATLAB code for voxel-wise resting-state HRF estimation and deconvolution<sup>[1
 3. <a name="3"><https://github.com/canlab/CanlabCore/tree/master/CanlabCore/HRF_Est_Toolbox2></a>
 4. <a name="4"><https://users.ugent.be/~dmarinaz/wgr_deconv_canonhrf_par.m></a>
 
-<details>
+</details>
+
+<details><summary>
+
 ```diff
-+  DOCUMENTATION:
++  DOCUMENTATION  
 ``` 
+</summary>
+
 Illustrating the pipeline for voxel-wise resting-state HRF estimation as well as parameter retrieval by means of a concise overview in Markdown<sup>[5](#5)</sup> using ```wgr_rshrf_estimation_canonhrf2dd_par2.m```<sup>[1](#1)</sup> and ```wgr_get_parameters.m```<sup>[2](#2)</sup> and a reference to a more detailed hands-on demo in MATLAB<sup>[6](#6)</sup> using ```wgr_deconv_canonhrf_par.m```<sup>[4](#4)</sup>; the latter also illustrates the voxel-wise resting-state HRF deconvolution. 
 
 5. <a name="5">```README.md```</a> 
 6. <a name="6"><https://users.ugent.be/~dmarinaz/wgr_voxelwise_HRF_deconvolution_demo.m></a> 
 
+</details>
 </details>
 
 ***
