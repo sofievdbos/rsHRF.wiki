@@ -62,7 +62,7 @@ Files:
 +  📖 DOCUMENTATION/DEMO: 4D NIfTI
 ``` 
 
-<p align="justify">An updated and expanded version<sup><a href="#7" title="demo_4d_rsHRF.m">7</a></sup> of the more detailed hands-on demo in MATLAB able to read and write <b><i>4D NIfTI</i></b> (.nii) files and implementing <code>wgr_rshrf_estimation_canonhrf2dd_par2.m</code><sup><a href="#1" title="wgr_rshrf_estimation_canonhrf2dd_par2.m">1</a></sup> and <code>wgr_get_parameters.m</code><sup><a href="#2" title="wgr_get_parameters.m">2</a></sup> instead of <code>wgr_deconv_canonhrf_par.m</code><sup><a href="#4" title="https://users.ugent.be/~dmarinaz/wgr_deconv_canonhrf_par.m">4</a></sup>, is committed to GitHub. A data structure example<sup><a href="#8" title="data_structure_example.txt">8</a></sup> is committed as well.</p> 
+<p align="justify">An updated and expanded version<sup><a href="#7" title="demo_4d_rsHRF.m">7</a></sup> of the more detailed hands-on demo in MATLAB including the option to read and write <b><i>4D NIfTI</i></b> (.nii) files and implementing <code>wgr_rshrf_estimation_canonhrf2dd_par2.m</code><sup><a href="#1" title="wgr_rshrf_estimation_canonhrf2dd_par2.m">1</a></sup> and <code>wgr_get_parameters.m</code><sup><a href="#2" title="wgr_get_parameters.m">2</a></sup> instead of <code>wgr_deconv_canonhrf_par.m</code><sup><a href="#4" title="https://users.ugent.be/~dmarinaz/wgr_deconv_canonhrf_par.m">4</a></sup>, is committed to GitHub. A data structure example<sup><a href="#8" title="data_structure_example.txt">8</a></sup> is committed as well.</p> 
 
 Files:
 
@@ -78,11 +78,11 @@ Files:
 +  💻 CODE: sFIR and rbeta
 ``` 
 
-<p align="justify">An updated and expanded version<sup><a href="#9" title="hrf_retrieval_and_deconvolution_para.m">9</a></sup> of <code>wgr_deconv_canonhrf_par.m</code><sup><a href="#4" title="https://users.ugent.be/~dmarinaz/wgr_deconv_canonhrf_par.m">4</a></sup> with the rsHRF estimation method set by the <i>flag</i> parameter, being either <i>canon2dd</i>, the smoothed Finite Impulse Response basis functions (denoted as <b><i>sFIR</i></b>), or the <b><i>rbeta</i></b> function (<a href="#ref2">Tagliazucchi et al., 2012</a>). The option to upsample the time resolution and the temporal_mask argument used to exclude pseudo point process events induced by motion artifacts have not yet been included. Again, some subfunctions of the MATLAB code are modified from the HRF Estimation Toolbox<sup><a href="#3" title="https://github.com/canlab/CanlabCore/tree/master/CanlabCore/HRF_Est_Toolbox2">3</a></sup> (<a href="#ref1">Lindquist, Waugh, & Wager, 2007</a>).</p>
+<p align="justify">An updated and expanded version<sup><a href="#9" title="hrf_retrieval_and_deconvolution_para.m">9</a></sup> of <code>wgr_deconv_canonhrf_par.m</code><sup><a href="#4" title="https://users.ugent.be/~dmarinaz/wgr_deconv_canonhrf_par.m">4</a></sup> with the rsHRF estimation method set by the <i>flag</i> parameter, being either <i>canon2dd</i>, the smoothed Finite Impulse Response basis functions (denoted as <b><i>sFIR</i></b>), or the <b><i>rbeta</i></b> function (<a href="#ref2">Tagliazucchi et al., 2012</a>). The option to upsample the time resolution and the <i>temporal_mask</i> argument used to exclude pseudo point process events induced by motion artifacts have not yet been included. Again, some subfunctions of the MATLAB code are modified from the HRF Estimation Toolbox<sup><a href="#3" title="https://github.com/canlab/CanlabCore/tree/master/CanlabCore/HRF_Est_Toolbox2">3</a></sup> (<a href="#ref1">Lindquist, Waugh, & Wager, 2007</a>).</p>
 
 File: 
 
-9. `hrf_retrieval_and_deconvolution_para.m` <sup>D: <i>May 31, 2018</i></sup> (with the modified  `Fit_Canonical_HRF2()`<sup><a href="#3" title="https://github.com/canlab/CanlabCore/tree/master/CanlabCore/HRF_Est_Toolbox2">3</a></sup>, `CanonicalBasisSet()`<sup><a href="#3" title="https://github.com/canlab/CanlabCore/tree/master/CanlabCore/HRF_Est_Toolbox2">3</a></sup>, `Fit_sFIR()`<sup><a href="#3" title="https://github.com/canlab/CanlabCore/tree/master/CanlabCore/HRF_Est_Toolbox2">3</a></sup>, and `tor_make_deconv_mtx3()`<sup><a href="#3" title="https://github.com/canlab/CanlabCore/tree/master/CanlabCore/HRF_Est_Toolbox2">3</a></sup> subfunctions)
+9. <a name="9">`hrf_retrieval_and_deconvolution_para.m` <sup>D: <i>May 31, 2018</i></sup> (with the modified  `Fit_Canonical_HRF2()`<sup><a href="#3" title="https://github.com/canlab/CanlabCore/tree/master/CanlabCore/HRF_Est_Toolbox2">3</a></sup>, `CanonicalBasisSet()`<sup><a href="#3" title="https://github.com/canlab/CanlabCore/tree/master/CanlabCore/HRF_Est_Toolbox2">3</a></sup>, `Fit_sFIR()`<sup><a href="#3" title="https://github.com/canlab/CanlabCore/tree/master/CanlabCore/HRF_Est_Toolbox2">3</a></sup>, and `tor_make_deconv_mtx3()`<sup><a href="#3" title="https://github.com/canlab/CanlabCore/tree/master/CanlabCore/HRF_Est_Toolbox2">3</a></sup> subfunctions)
 <br>
 
 ```diff
@@ -93,7 +93,7 @@ File:
 
 File:
 
-10. `demo_main_deconvolution_FIR.m` <sup>D: <i>May 31, 2018</i></sup>
+10. <a name="10">`demo_main_deconvolution_FIR.m` <sup>D: <i>May 31, 2018</i></sup>
 
 </details>
 
@@ -110,10 +110,10 @@ File:
 
 Files: 
 
-11. <a href="https://github.com/compneuro-da/rsHRF/commits/master/wgr_rsHRF_FIR.m">📅</a> `wgr_rsHRF_FIR.m` (with the modified `Fit_sFIR2()`<sup><a href="#3" title="https://github.com/canlab/CanlabCore/tree/master/CanlabCore/HRF_Est_Toolbox2">3</a></sup> and `tor_make_deconv_mtx3()`<sup><a href="#3" title="https://github.com/canlab/CanlabCore/tree/master/CanlabCore/HRF_Est_Toolbox2">3</a></sup> subfunctions)
-12. <a href="https://github.com/compneuro-da/rsHRF/commits/master/knee_pt.m">📅</a> `knee_pt.m` 
-13. <a href="https://github.com/compneuro-da/rsHRF/commits/master/rest_IdealFilter.m">📅</a> `rest_IdealFilter.m`
-14. <a href="https://github.com/compneuro-da/rsHRF/commits/master/rest_nextpow2_one35.m">📅</a> `rest_nextpow2_one35.m`
+11. <a href="https://github.com/compneuro-da/rsHRF/commits/master/wgr_rsHRF_FIR.m">📅</a> <a name="11">`wgr_rsHRF_FIR.m` (with the modified `Fit_sFIR2()`<sup><a href="#3" title="https://github.com/canlab/CanlabCore/tree/master/CanlabCore/HRF_Est_Toolbox2">3</a></sup> and `tor_make_deconv_mtx3()`<sup><a href="#3" title="https://github.com/canlab/CanlabCore/tree/master/CanlabCore/HRF_Est_Toolbox2">3</a></sup> subfunctions)
+12. <a href="https://github.com/compneuro-da/rsHRF/commits/master/knee_pt.m">📅</a> <a name="12">`knee_pt.m` 
+13. <a href="https://github.com/compneuro-da/rsHRF/commits/master/rest_IdealFilter.m">📅</a> <a name="13">`rest_IdealFilter.m`
+14. <a href="https://github.com/compneuro-da/rsHRF/commits/master/rest_nextpow2_one35.m">📅</a> <a name="14">`rest_nextpow2_one35.m`
 <br>
 
 ```diff
@@ -131,7 +131,7 @@ Files:
 !  💻 CODE + 📖 DOCUMENTATION/DEMO: number of pseudo point process events
 ``` 
 
-<p align="justify">The event_bold parameter is Added/updated in(to) the <code>wgr_rshrf_estimation_canonhrf2dd_par2.m</code><sup><a href="#1" title="wgr_rshrf_estimation_canonhrf2dd_par2.m">1</a></sup> and wgr_rsHRF_FIR.m<sup><a href="#11" title="wgr_rsHRF_FIR.m">11</a></sup> functions. As a result, each voxel’s <b><i>number of pseudo point process events</i></b> can be written back into a NIfTI (.nii) file (<code>demo_4d_rsHRF.m</code><sup><a href="#7" title="demo_4d_rsHRF.m">7</a></sup>). The <code>knee_pt.m</code><sup><a href="#12" title="knee_pt.m">12</a></sup> function has not yet been inserted into <code>wgr_rshrf_estimation_canonhrf2dd_par2.m</code><sup><a href="#1" title="wgr_rshrf_estimation_canonhrf2dd_par2.m">1</a></sup> as an alternative to <code>min()</code> for the rsHRF lag estimation. <sup>M: <i>Aug 4 – 5, 2018</i></sup></p>
+<p align="justify">The event_bold parameter is added/updated in(to) the <code>wgr_rshrf_estimation_canonhrf2dd_par2.m</code><sup><a href="#1" title="wgr_rshrf_estimation_canonhrf2dd_par2.m">1</a></sup> and <code>wgr_rsHRF_FIR.m</code><sup><a href="#11" title="wgr_rsHRF_FIR.m">11</a></sup> functions. As a result, each voxel’s <b><i>number of pseudo point process events</i></b> can be written back into a NIfTI (.nii) file (<code>demo_4d_rsHRF.m</code><sup><a href="#7" title="demo_4d_rsHRF.m">7</a></sup>). The <code>knee_pt.m</code><sup><a href="#12" title="knee_pt.m">12</a></sup> function has not yet been inserted into <code>wgr_rshrf_estimation_canonhrf2dd_par2.m</code><sup><a href="#1" title="wgr_rshrf_estimation_canonhrf2dd_par2.m">1</a></sup> as an alternative to <code>min()</code> for the rsHRF lag estimation. <sup>M: <i>Aug 4 – 5, 2018</i></sup></p>
 
 </details>
 
@@ -146,7 +146,7 @@ Files:
 
 File:
 
-15. `zscore.m`
+15. <a name="15">`zscore.m`
 <br>
 
 ```diff
@@ -157,7 +157,7 @@ File:
 
 Files:
 
-16. examples:
+16. <a name="16">examples:
     1. <a href="https://github.com/compneuro-da/rsHRF/commits/master/demo_voxel.m">📅</a>  `demo_voxel.m`, <a href="https://github.com/compneuro-da/rsHRF/commits/master/voxelsample_hcp.mat">📅</a> `voxelsample_hcp.mat`
     2. <a href="https://github.com/compneuro-da/rsHRF/commits/master/demo_voxel_calcium.m">📅</a> `demo_voxel_calcium.m`, <a href="https://github.com/compneuro-da/rsHRF_data/commits/master/calcium.mat">📅</a> `calcium.mat` <sup>A: <i>Jul 22, 2018</i>; M: <i>Dec 25, 2018</i> (moved to `rsHRF_data`)</sup> 
 
@@ -174,7 +174,7 @@ Files:
 
 Files: 
 
-17. SPM plugin v1.0 – code:
+17. <a name="17">SPM plugin v1.0 – code:
     1. <a href="https://github.com/compneuro-da/rsHRF/commits/master/spm_rsHRF.m">📅</a> `spm_rsHRF.m`, <a href="https://github.com/compneuro-da/rsHRF/commits/master/rsHRF.m">📅</a> `rsHRF.m`, <a href="https://github.com/compneuro-da/rsHRF/commits/master/tbx_cfg_rsHRF.m">📅</a> `tbx_cfg_rsHRF.m`, <a href="https://github.com/compneuro-da/rsHRF/commits/master/rsHRF.man">📅</a> `rsHRF.man`
     2. <a href="https://github.com/compneuro-da/rsHRF/commits/master/deleteoutliers.m">📅</a> `deleteoutliers.m`, <a href="https://github.com/compneuro-da/rsHRF/commits/master/inpaint_nans3.m">📅</a> `inpaint_nans3.m`
     3. <a href="https://github.com/compneuro-da/rsHRF/commits/master/wgr_rsHRF_global_para.m">📅</a> `wgr_rsHRF_global_para.m`, <a href="https://github.com/compneuro-da/rsHRF/commits/master/wgr_rshrf_estimation_canonhrf2dd_par2.m">📅</a> `wgr_rshrf_estimation_canonhrf2dd_par2.m`, <a href="https://github.com/compneuro-da/rsHRF/commits/master/wgr_rsHRF_FIR.m">📅</a> `wgr_rsHRF_FIR.m`, <a href="https://github.com/compneuro-da/rsHRF/commits/master/wgr_get_parameters.m">📅</a> `wgr_rsHRF_get_parameters.m`
@@ -188,7 +188,7 @@ Files:
 
 Files:
 
-18. SPM plugin v1.0 – documentation/demo: 
+18. <a name="18">SPM plugin v1.0 – documentation/demo: 
     1. <a href="https://github.com/compneuro-da/rsHRF/commits/master/demo_jobs.zip">📅</a> `demo_jobs`: `ROIsig_job01.mat`, `ROIwise_normalized_space_job01.mat`, `voxelwise_native_space_job01.mat`, `voxelwise_normalized_space_job01.mat`
     2. <a href="https://github.com/compneuro-da/rsHRF/commits/master/rsHRF_toolbox.pptx">📅</a> `rsHRF_toolbox.pptx`
     3. <a href="https://github.com/compneuro-da/rsHRF/commits/master/eve.mat">📅</a> `eve.mat` and <a href="https://github.com/compneuro-da/rsHRF/commits/master/voxelsample_bilgin.mat">📅</a> `voxelsample_bilgin.mat`
@@ -202,9 +202,9 @@ Files:
 !  💻 CODE + 📖 DOCUMENTATION/DEMO: Tikhonov regularization
 ``` 
 
-<p align="justify">The <code>knee_pt.m</code><sup><a href="#12" title="knee_pt.m">12</a></sup> function is inserted into <code>wgr_rshrf_estimation_canonhrf2dd_par2.m</code><sup><a href="#1" title="wgr_rshrf_estimation_canonhrf2dd_par2.m">1</a></sup> as an alternative to <code>min()</code> for the rsHRF lag estimation. To avoid division by zero when deconvolving the BOLD signal using the Inverse fast Fourier transform (<code>ifft.m</code>), the <b><i>Tikhonov regularization</i></b><sup><a href="#19">12</a></sup> was implemented and adapted accordingly in <code>demo_4d_rsHRF.m</code><sup><a href="#7" title="demo_4d_rsHRF.m">7</a></sup>, <code>demo_voxel.m</code><sup><a href="#16" title="demo_voxel.m">16i</a></sup>, <code>demo_voxel_calcium.m</code><sup><a href="#16" title="demo_voxel_calcium.m">16ii</a></sup>, and <code>rsHRF.m</code><sup><a href="#17" title="rsHRF.m">17i</a></sup>.</p>
+<p align="justify">The <code>knee_pt.m</code><sup><a href="#12" title="knee_pt.m">12</a></sup> function is inserted into <code>wgr_rshrf_estimation_canonhrf2dd_par2.m</code><sup><a href="#1" title="wgr_rshrf_estimation_canonhrf2dd_par2.m">1</a></sup> as an alternative to <code>min()</code> for the rsHRF lag estimation. To avoid division by zero when deconvolving the BOLD signal using the Inverse fast Fourier transform (<code>ifft.m</code>), the <b><i>Tikhonov regularization</i></b><sup><a href="#19">19</a></sup> was implemented and adapted accordingly in <code>demo_4d_rsHRF.m</code><sup><a href="#7" title="demo_4d_rsHRF.m">7</a></sup>, <code>demo_voxel.m</code><sup><a href="#16" title="demo_voxel.m">16i</a></sup>, <code>demo_voxel_calcium.m</code><sup><a href="#16" title="demo_voxel_calcium.m">16ii</a></sup>, and <code>rsHRF.m</code><sup><a href="#17" title="rsHRF.m">17i</a></sup>.</p>
 
-19. `data_deconv = ifft(conj(H).*M./(H.*conj(H)+.1*mean(H.*conj(H))));`
+19. <a name="19">`data_deconv = ifft(conj(H).*M./(H.*conj(H)+.1*mean(H.*conj(H))));`
 
 </details>
 
@@ -219,7 +219,7 @@ Files:
 
 File: 
 
-20. <a href="https://github.com/compneuro-da/rsHRF/commits/master/LICENSE">📅</a> `LICENSE`
+20. <a href="https://github.com/compneuro-da/rsHRF/commits/master/LICENSE">📅</a> <a name="20">`LICENSE`
 
 </details>
 
@@ -231,7 +231,7 @@ File:
 ``` 
 
 * <code><b>knee_pt.m</b></code><sup><a href="#12" title="knee_pt.m">12</a></sup>: 
-    * <i>Nov 4, 2018</i>: If <code>(length(lag) < 3)</code>, use <code>min()</code> instead of the <code>knee_pt.m</code><sup><a href="#12" title="knee_pt.m">12</a></sup> function for the  rsHRF lag estimation; the <code>knee_pt.m</code><sup><a href="#12" title="knee_pt.m">12</a></sup> function is modified accordingly. 
+    * <i>Nov 4, 2018</i>: If <code>(length(lag) < 3)</code>, <code>min()</code> is used instead of the <code>knee_pt.m</code><sup><a href="#12" title="knee_pt.m">12</a></sup> function for the  rsHRF lag estimation; the <code>knee_pt.m</code><sup><a href="#12" title="knee_pt.m">12</a></sup> function is modified accordingly. 
     * <i>Dec 9, 2018</i>: To uniform <code>wgr_rshrf_estimation_canonhrf2dd_par2.m</code><sup><a href="#1" title="wgr_rshrf_estimation_canonhrf2dd_par2.m">1</a></sup> and <code>wgr_rsHRF_FIR.m</code><sup><a href="#11" title="wgr_rsHRF_FIR.m">11</a></sup>, the <code>wgr_rshrf_estimation_canonhrf2dd_par2.m</code><sup><a href="#1" title="wgr_rshrf_estimation_canonhrf2dd_par2.m">1</a></sup> function is revised. Concretely, <code>beta(:, id+1)</code> and <code>lag(id+1)</code> are selected instead of <code>beta(:, id)</code> and <code>lag(id)</code> respectively. 
 * <b><i>datatype</i></b>: 
     * <i>Nov 4, 2018</i>: <code>v1(i).dt = [16,0]</code> is included as the NIfTI file’s (.nii) datatype in <code>demo_4d_data.m</code><sup><a href="#7" title="demo_4d_rsHRF.m">7</a></sup> and <code>rsHRF.m</code><sup><a href="#17" title="rsHRF.m">17i</a></sup>. 
@@ -247,7 +247,7 @@ File:
 !  💻 CODE: SPM plugin (v2.0)
 ``` 
 
-<p align="justify">The second version (<b><i>v2.0</i></b>) of the <b><i>SPM plugin</i></b> is released on GitHub, adding both functional (Pearson/Spearman correlation) and effective (Pairwise/Conditional/Partially Conditioned Granger causality) connectivity analyses to the processing pipeline. Corresponding modifications are inserted into <code>rsHRF.m</code><sup><a href="#17" title="rsHRF.m">17i</a></sup>, <code>rsHRF.man</code><sup><a href="#17" title="rsHRF.man">17i</a></sup>, and <code>tbx_cfg_rsHRF.m</code><sup><a href="#17" title="tbx_cfg_rsHRF.m">17i</a></sup> with all connectivity subfunctions being incorporated into <code>rsHRF.m</code><sup><a href="#17" title="rsHRF.m">17i</a></sup>. A few global parameters are added to/omitted from <code>wgr_rsHRF_global_para.m</code>><sup><a href="#17" title="wgr_rsHRF_global_para.m">17iii</a></sup>. The first version (v1.0) of the SPM plugin is still available for download through <a href="https://github.com/compneuro-da/rsHRF_data/raw/master/rsHRF_v1_2018.zip">https://github.com/compneuro-da/rsHRF_data/raw/master/rsHRF_v1_2018.zip</a>.</p>
+<p align="justify">The second version (<b><i>v2.0</i></b>) of the <b><i>SPM plugin</i></b> is released on GitHub, adding both functional (Pearson/Spearman correlation) and effective (Pairwise/Conditional/Partially Conditioned Granger causality) connectivity analyses to the processing pipeline. Corresponding modifications are inserted into <code>rsHRF.m</code><sup><a href="#17" title="rsHRF.m">17i</a></sup>, <code>rsHRF.man</code><sup><a href="#17" title="rsHRF.man">17i</a></sup>, and <code>tbx_cfg_rsHRF.m</code><sup><a href="#17" title="tbx_cfg_rsHRF.m">17i</a></sup> with all connectivity subfunctions being incorporated into <code>rsHRF.m</code><sup><a href="#17" title="rsHRF.m">17i</a></sup>. A few global parameters are added to/omitted from <code>wgr_rsHRF_global_para.m</code><sup><a href="#17" title="wgr_rsHRF_global_para.m">17iii</a></sup>. The first version (v1.0) of the SPM plugin is still available for download through <a href="https://github.com/compneuro-da/rsHRF_data/raw/master/rsHRF_v1_2018.zip">https://github.com/compneuro-da/rsHRF_data/raw/master/rsHRF_v1_2018.zip</a>.</p>
 <br>
 
 ```diff
@@ -258,7 +258,7 @@ File:
 
 File:
 
-21. <a href="https://github.com/compneuro-da/rsHRF/commits/master/rsHRF_install_SPM.m">📅</a> `rsHRF_install_SPM.m`
+21. <a href="https://github.com/compneuro-da/rsHRF/commits/master/rsHRF_install_SPM.m">📅</a> <a name="21">`rsHRF_install_SPM.m`
 <br>
 
 ```diff
