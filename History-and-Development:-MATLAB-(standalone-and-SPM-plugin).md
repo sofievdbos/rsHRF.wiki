@@ -1,6 +1,7 @@
 📅 GitHub Commit History: MATLAB (standalone + SPM plugin)  
 ----
-💻 CODE, 📖 DOCUMENTATION/DEMO, and 🏷 LICENSE
+✏️ LAST UPDATED ON: <i>Oct 23, 2019</i><br><br>
+💻 CODE, 📖 DOCUMENTATION/DEMO, and 🏷 LICENSE 
 
 Files with:
 
@@ -223,7 +224,7 @@ File:
 
 </details>
 
-<details><summary><a href="" title="<DEBUGGING>"><i>Aug 29 + Nov 4 + Dec 9, 2018 </i></a> 💻📖</summary>
+<details><summary><a href="" title="<DEBUGGING>"><i>Aug 29 + Nov 4 + Dec 9, 2018</i></a> 💻📖</summary>
 <br>
 
 ```diff
@@ -280,9 +281,11 @@ File:
 
 </details>
 
+### References: 
 
-
-
+* <a name="ref1">Lindquist, M. A., Waugh, C., & Wager, T. D. (2007). Modeling state-related fMRI activity using change-point theory. <i>NeuroImage</i>, <i>35</i>(3), 1125-1141. <https://doi.org/10.1016/j.neuroimage.2007.01.004> 
+* <a name="ref3">Song, X. W., Dong, Z. Y., Long, X. Y., Li, S. F., Zuo, X. N., Zhu, C. Z., ... & Zang, Y. F. (2011). REST: A toolkit for resting-state functional magnetic resonance imaging data processing. <i>PloS one</i>, <i>6</i>(9), e25031. <https://doi.org/10.1371/journal.pone.0025031> 
+* <a name="ref2">Tagliazucchi, E., Balenzuela, P., Fraiman, D., & Chialvo, D. R. (2012). Criticality in large-scale brain fMRI dynamics unveiled by a novel point process analysis. <i>Frontiers in Physiology</i>, <i>3</i>, 15. <https://doi.org/10.3389/fphys.2012.00015>
                                                                           
    
 
