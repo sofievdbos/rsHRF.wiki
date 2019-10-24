@@ -7,12 +7,14 @@ based on ppt (see!!);link titles to sidepage index!!
 ---
 --> add explanations for these + see doc!! 
 
-1. Resting-state HRF deconvolution
+1. Denoising
+
+2. Resting-state HRF deconvolution
     * Voxel-wise
     * ROI-wise, with as input: <i>whole_brain.nii</i>
     * ROI-signal, with as input: <i>signal.mat/.txt<i>
 
-2. Connectivity analysis (Seed to Voxels, ROI to ROI)
+3. Connectivity analysis (Seed to Voxels, ROI to ROI)
     * FC: Correlation
         * Pearson
         * Spearman correlation        
