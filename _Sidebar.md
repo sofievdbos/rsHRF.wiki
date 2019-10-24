@@ -4,7 +4,7 @@
     * <a href="https://github.com/sofievdbos/rsHRF/wiki/History-and-Development:-MATLAB-(standalone-and-SPM-plugin)#2018"><i>2018</i></a>
     * <a href="https://github.com/sofievdbos/rsHRF/wiki/History-and-Development:-MATLAB-(standalone-and-SPM-plugin)#2019"><i>2019</i></a>
 * <b>Manual</b>
-    * <a href="https://github.com/sofievdbos/rsHRF/wiki/02.-Installation"><i>Installation</i></a>
-    * <a href="https://github.com/sofievdbos/rsHRF/wiki/03.-Overview-&-Usage"><i>Usage</i></a>
-    * <a href="https://github.com/sofievdbos/rsHRF/wiki/04.-MATLAB-batch-jobs"><i>MATLAB batch jobs</i></a>
+    * <a href="https://github.com/sofievdbos/rsHRF/wiki/02.-Installation">Installation</a>
+    * <a href="https://github.com/sofievdbos/rsHRF/wiki/03.-Overview-&-Usage">Usage</a>
+    * <a href="https://github.com/sofievdbos/rsHRF/wiki/04.-MATLAB-batch-jobs">MATLAB batch jobs</a>
 
