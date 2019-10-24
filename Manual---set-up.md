@@ -10,4 +10,6 @@
 			             = spm('Dir')
     * Or add it into ./SPM/toolbox/
 
-### 
+3. Start rsHRF
+
+4. Start connectivity analysis
